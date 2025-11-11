@@ -2,7 +2,7 @@
 
 VP of AI at Jimdo — I build AI systems and lead teams that ship production AI products.
 
-Most of my work is hands-on: real code, LangGraph architectures, and production-ready AI agents that serve millions of users creating websites.
+Most of my work is hands-on: real code, LangGraph architectures, and production-ready AI agents that serve millions of solopreneurs building and running their business online.
 
 ## What I work on
 
